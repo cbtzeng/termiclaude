@@ -1,0 +1,22 @@
+.app {
+  display: flex;
+  width: 100vw;
+  height: 100vh;
+  background: #1e1e2e;
+  color: #cdd6f4;
+  overflow: hidden;
+}
+
+.main-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+}
+
+.terminal-container {
+  flex: 1;
+  background: #1e1e2e;
+  overflow: hidden;
+  position: relative;
+}
