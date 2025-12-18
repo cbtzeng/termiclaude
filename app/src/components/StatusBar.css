@@ -1,0 +1,75 @@
+.status-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 16px;
+  background: #181825;
+  border-top: 1px solid #313244;
+  font-size: 12px;
+  color: #a6adc8;
+}
+
+.status-bar-left,
+.status-bar-center,
+.status-bar-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.status-bar-left {
+  flex: 1;
+}
+
+.status-bar-right {
+  flex: 1;
+  justify-content: flex-end;
+}
+
+.status-indicator {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 500;
+}
+
+.status-ready {
+  color: #a6e3a1;
+}
+
+.status-running {
+  color: #89b4fa;
+}
+
+.status-waiting {
+  color: #f9e2af;
+  animation: blink 1s infinite;
+}
+
+.status-error {
+  color: #f38ba8;
+}
+
+.status-idle {
+  color: #6c7086;
+}
+
+@keyframes blink {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.status-cwd {
+  max-width: 300px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.status-time {
+  font-variant-numeric: tabular-nums;
+}

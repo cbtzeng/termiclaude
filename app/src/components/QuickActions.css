@@ -1,0 +1,86 @@
+.quick-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 16px;
+  background: #181825;
+  border-top: 1px solid #313244;
+}
+
+.quick-actions-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.quick-action {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  background: #1e1e2e;
+  border: 1px solid #313244;
+  border-radius: 8px;
+  color: #cdd6f4;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  font-size: 13px;
+}
+
+.quick-action:hover {
+  background: #313244;
+  border-color: #45475a;
+}
+
+.quick-action:active {
+  transform: scale(0.98);
+}
+
+.quick-action.yes {
+  border-color: #a6e3a1;
+}
+
+.quick-action.yes:hover {
+  background: rgba(166, 227, 161, 0.1);
+  color: #a6e3a1;
+}
+
+.quick-action.no {
+  border-color: #f38ba8;
+}
+
+.quick-action.no:hover {
+  background: rgba(243, 139, 168, 0.1);
+  color: #f38ba8;
+}
+
+.quick-action.interrupt {
+  border-color: #f9e2af;
+}
+
+.quick-action.interrupt:hover {
+  background: rgba(249, 226, 175, 0.1);
+  color: #f9e2af;
+}
+
+.quick-action.copy:hover {
+  background: rgba(137, 180, 250, 0.1);
+  border-color: #89b4fa;
+  color: #89b4fa;
+}
+
+.action-icon {
+  font-size: 14px;
+}
+
+.action-label {
+  font-weight: 500;
+}
+
+.action-shortcut {
+  font-size: 11px;
+  color: #6c7086;
+  padding: 2px 6px;
+  background: #11111b;
+  border-radius: 4px;
+}
